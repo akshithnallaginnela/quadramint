@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start a project with Quadramint</title>
+<meta name="claude:search" content="Start a project page for QUADRAMINT.CO. A short form builds a written project brief from your name, business, the teams you need, timing and notes, which you can copy and send.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="sr" href="#main">Skip to content</a>
+<header class="site-head" id="top">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html" aria-label="Quadra mint co, home"><img src="assets/img/mark.png" alt="" width="34" height="34"><span>quadra mint co<span class="d">.</span></span></a>
+    <nav class="nav" aria-label="Main">
+      <div class="links" id="links"><a class="l" href="dev-ai.html">Dev &amp; AI</a><a class="l" href="media.html">Media</a><a class="l" href="lead-ops.html">Lead Ops</a><a class="l" href="closing.html">Closing</a><a class="l" href="work.html">Work</a><a class="l only-m" href="start.html">Start a project</a></div>
+      <a class="btn" href="start.html">Start a project</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+<main id="main">
+<section class="sec" style="padding-top:clamp(32px,6vh,80px)">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Tell us what you need.</h2>
+      <p class="lead">Fill this in and you get a written brief to send us. Short is fine. We will propose a scope and a price before any work begins.</p>
+    </div>
+    <form id="form" autocomplete="off">
+      <div class="two">
+        <div class="f"><label for="f-name">Your name</label><input type="text" id="f-name" placeholder="Name"></div>
+        <div class="f"><label for="f-biz">Business</label><input type="text" id="f-biz" placeholder="What you run"></div>
+      </div>
+      <fieldset class="f"><legend>Which teams do you need?</legend>
+        <div class="checks">
+          <span><input type="checkbox" id="t-dev" value="Dev &amp; AI"><label for="t-dev">Dev &amp; AI</label></span>
+          <span><input type="checkbox" id="t-med" value="Media"><label for="t-med">Media</label></span>
+          <span><input type="checkbox" id="t-lead" value="Lead Ops"><label for="t-lead">Lead Ops</label></span>
+          <span><input type="checkbox" id="t-close" value="Closing"><label for="t-close">Closing</label></span>
+          <span><input type="checkbox" id="t-unsure" value="Not sure yet"><label for="t-unsure">Not sure yet</label></span>
+        </div>
+      </fieldset>
+      <div class="f"><label for="f-when">When do you want to start?</label>
+        <select id="f-when"><option>Within a month</option><option>In one to three months</option><option>Just exploring</option></select></div>
+      <div class="f"><label for="f-note">What should we know?</label><textarea id="f-note" placeholder="The problem, the deadline, links to what you have today"></textarea></div>
+      <div><div class="brief" id="brief" aria-live="polite"></div></div>
+      <div class="actions">
+        <button class="btn" id="copy" type="button">Copy brief</button>
+        <a class="btn ghost" id="mail" href="#" hidden>Email this brief</a>
+        <a class="btn ghost" id="wa" href="#" hidden>Send on WhatsApp</a>
+        <span class="note" id="note" role="status"></span>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="assets/img/lockup.png" alt="Quadra mint co logo" width="629" height="525">
+      <p class="mis">Build smarter business solutions. Create measurable impact. Enable growth.</p>
+    </div>
+    <nav class="cols" aria-label="Footer"><a href="dev-ai.html">Dev &amp; AI</a><a href="media.html">Media</a><a href="lead-ops.html">Lead Ops</a><a href="closing.html">Closing</a><a href="work.html">Work</a><a href="start.html">Start a project</a></nav>
+    <div class="fine"><span>2026 QUADRAMINT.CO, India</span><span>Code, content, leads, closed. Four teams, one complete pipeline.</span></div>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
